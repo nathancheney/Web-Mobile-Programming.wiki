@@ -5,5 +5,4 @@ Welcome to the Web-Mobile-Programming wiki!<br>
 - Added Documentation and Source Folders<br>
 - Created first HTML file and pushed it to GitHub from remote repository<br>
 
-# ICP-2:
 
