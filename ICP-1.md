@@ -3,3 +3,4 @@
 - Created GitHub page for the class<br>
 - Added Documentation and Source Folders<br>
 - Created first HTML file and pushed it to GitHub from remote repository<br>
+[[/images/index.png]]
